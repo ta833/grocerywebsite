@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Shopping - The Market</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        /* Search bar */
+        .search-bar {
+            background: #4CAF50;
+            border-radius: 25px;
+            border: none;
+            padding: 8px 20px;
+            color: #fff;
+        }
+        .search-bar::placeholder {
+            color: #e8f5e9;
+        }
+
+        /* Product card */
+        .product-card {
+            border: 1px solid #eee;
+            border-radius: 10px;
+            padding: 12px;
+            position: relative;
+            background: #fff;
+        }
+
+        .product-card img {
+            height: 120px;
+            object-fit: contain;
+        }
+
+        .discount {
+            position: absolute;
+            top: 8px;
+            left: 8px;
+            background: #8BC34A;
+            color: #000;
+            font-size: 12px;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-weight: 600;
+        }
+
+        .wishlist {
+            position: absolute;
+            top: 8px;
+            right: 8px;
+            color: green;
+        }
+
+        .rating {
+            font-size: 13px;
+        }
+
+        .add-btn {
+            border: 1px solid #dc3545;
+            color: #dc3545;
+            padding: 2px 12px;
+            border-radius: 15px;
+            font-size: 13px;
+            background: #fff;
+        }
+
+        /* Footer */
+        footer {
+            background: #f5a400;
+            padding: 40px 0;
+            margin-top: 50px;
+        }
+
+        footer a {
+            text-decoration: none;
+            color: #000;
+            display: block;
+            margin-bottom: 6px;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="container py-3">
+    <div class="row align-items-center">
+        <div class="col-md-2">
+            <img src="logo.jpg" height="45" alt="The Market Logo">
+        </div>
+
+        <div class="col-md-7">
+            <input type="text" class="form-control search-bar" placeholder="Search product category">
+        </div>
+
+        <div class="col-md-3 text-end">
+            <i class="fa-regular fa-user me-3"></i>
+            <i class="fa-regular fa-heart me-3"></i>
+            <i class="fa-solid fa-cart-shopping me-3"></i>
+            <i class="fa-regular fa-bell"></i>
+        </div>
+    </div>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+    <div class="container">
+        <ul class="navbar-nav mx-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link text-success" href="shopping.html">Shopping</a></li>
+            <li class="nav-item"><a class="nav-link" href="categories.html">Categories</a></li>
+            <li class="nav-item"><a class="nav-link" href="blog.html">Blogs</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact us</a></li>
+            <li class="nav-item"><a class="nav-link" href="aboutus.html">About us</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- PRODUCTS -->
+<div class="container my-4">
+    <div class="row g-4">
+
+        <!-- PRODUCT 1 -->
+        <div class="col-md-3">
+            <div class="product-card">
+                <span class="discount">20%</span>
+                <i class="fa-regular fa-heart wishlist"></i>
+                <img src="shop1.jpg" class="img-fluid">
+                <small class="text-success">Fruits</small>
+                <h6>Banana</h6>
+                <div class="rating">⭐ 4.5</div>
+                <div class="d-flex justify-content-between mt-2">
+                    <strong>$14</strong>
+                    <button class="add-btn">Add</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- PRODUCT 2 -->
+        <div class="col-md-3">
+            <div class="product-card">
+                <span class="discount">20%</span>
+                <i class="fa-regular fa-heart wishlist"></i>
+                <img src="shop2.jpg" class="img-fluid">
+                <small class="text-success">Snacks & Sweets</small>
+                <h6>Red Heart Chocolate</h6>
+                <div class="rating">⭐ 4.5</div>
+                <div class="d-flex justify-content-between mt-2">
+                    <strong>$234</strong>
+                    <button class="add-btn">Add</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- PRODUCT 3 -->
+        <div class="col-md-3">
+            <div class="product-card">
+                <span class="discount">20%</span>
+                <i class="fa-regular fa-heart wishlist"></i>
+                <img src="shop3.jpg" class="img-fluid">
+                <small class="text-success">Vegetable</small>
+                <h6>Red Onion</h6>
+                <div class="rating">⭐ 4.5</div>
+                <div class="d-flex justify-content-between mt-2">
+                    <strong>$114</strong>
+                    <button class="add-btn">Add</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- PRODUCT 4 -->
+        <div class="col-md-3">
+            <div class="product-card">
+                <span class="discount">20%</span>
+                <i class="fa-regular fa-heart wishlist"></i>
+                <img src="shop4.jpg" class="img-fluid">
+                <small class="text-success">Fruit</small>
+                <h6>Green Apple</h6>
+                <div class="rating">⭐ 4.5</div>
+                <div class="d-flex justify-content-between mt-2">
+                    <strong>$20</strong>
+                    <button class="add-btn">Add</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- PRODUCT 5 -->
+        <div class="col-md-3">
+            <div class="product-card">
+                <span class="discount">20%</span>
+                <i class="fa-regular fa-heart wishlist"></i>
+                <img src="shop2.jpg" class="img-fluid">
+                <small class="text-success">Grocery</small>
+                <h6>Cooking Oil</h6>
+                <div class="rating">⭐ 4.5</div>
+                <div class="d-flex justify-content-between mt-2">
+                    <strong>$450</strong>
+                    <button class="add-btn">Add</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- PRODUCT 6 -->
+        <div class="col-md-3">
+            <div class="product-card">
+                <span class="discount">20%</span>
+                <i class="fa-regular fa-heart wishlist"></i>
+                <img src="shop5.jpg" class="img-fluid">
+                <small class="text-success">Grocery</small>
+                <h6>Wheat Flour</h6>
+                <div class="rating">⭐ 4.5</div>
+                <div class="d-flex justify-content-between mt-2">
+                    <strong>$234</strong>
+                    <button class="add-btn">Add</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- PRODUCT 7 -->
+        <div class="col-md-3">
+            <div class="product-card">
+                <span class="discount">20%</span>
+                <i class="fa-regular fa-heart wishlist"></i>
+                <img src="shop5.jpg" class="img-fluid">
+                <small class="text-success">Grocery</small>
+                <h6>Dish Cleaner</h6>
+                <div class="rating">⭐ 4.5</div>
+                <div class="d-flex justify-content-between mt-2">
+                    <strong>$114</strong>
+                    <button class="add-btn">Add</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- PRODUCT 8 -->
+        <div class="col-md-3">
+            <div class="product-card">
+                <span class="discount">20%</span>
+                <i class="fa-regular fa-heart wishlist"></i>
+                <img src="shop7.jpg" class="img-fluid">
+                <small class="text-success">Grocery</small>
+                <h6>Wheat Flour Pack</h6>
+                <div class="rating">⭐ 4.5</div>
+                <div class="d-flex justify-content-between mt-2">
+                    <strong>$220</strong>
+                    <button class="add-btn">Add</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <div class="container">
+        <div class="row">
+            <div class="col-md-3">
+                <img src="logo.jpg
+                " height="45"><br><br>
+                <p>Follow Us On :</p>
+                <i class="fab fa-facebook me-2"></i>
+                <i class="fab fa-instagram me-2"></i>
+                <i class="fab fa-twitter"></i>
+            </div>
+
+            <div class="col-md-3">
+                <strong>Company</strong>
+                <a href="#">About us</a>
+                <a href="#">Blog</a>
+                <a href="#">Contact us</a>
+                <a href="#">Career</a>
+            </div>
+
+            <div class="col-md-3">
+                <strong>Customer service</strong>
+                <a href="#">My Account</a>
+                <a href="#">Track your order</a>
+                <a href="#">Return</a>
+                <a href="#">FAQ</a>
+            </div>
+
+            <div class="col-md-3">
+                <strong>Contact info</strong>
+                <p>123-456-789</p>
+                <p>example@gmail.com</p>
+                <p>72 north street<br>Mumbai-001</p>
+            </div>
+        </div>
+
+        <hr>
+        <p class="text-center mb-0">
+            © 2025 The Market. All Rights Reserved.<br>
+            <small>Terms & Conditions | Privacy Policy</small>
+        </p>
+    </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
